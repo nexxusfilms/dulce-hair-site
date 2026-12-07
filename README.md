@@ -30,15 +30,16 @@ ao ar como está.
 | 12 | **Foto da profissional em resolução original** (a atual tem 683px de largura) | `assets/img/equipe.jpg` |
 | 5b | **Produto da progressiva**: linha/marca usada e número de registro na Anvisa (a duração — até 3 meses — já está confirmada) | `index.html` → seção `#progressiva` e FAQ |
 | ~~6~~ | ~~**Fotos reais**~~ — interior do salão e três trabalhos no ar | `assets/img/` (ver abaixo) |
-| 7 | **Domínio** nas tags `canonical`, `og:url`, `og:image` e no JSON-LD | `index.html` → `<head>` |
-| 8 | **IDs de pixel** (Meta / GA4 / Google Ads) | `index.html` → bloco `window.DULCE` |
-| ~~9~~ | ~~**Endereço do mapa**~~ — preenchido | `index.html` → seção `#localizacao` |
+| ~~7~~ | ~~**Domínio**~~ — `www.dulcehair.com.br` no ar (Vercel + Registro.br), redirecionando o ápice | `index.html` → `<head>` |
+| ~~8a~~ | ~~**Meta Pixel**~~ — preenchido | `index.html` → bloco `window.DULCE` |
+| 8b | **GA4 e Google Ads** — ainda sem ID | `index.html` → bloco `window.DULCE` |
+| ~~9~~ | ~~**Endereço do mapa**~~ — preenchido (e corrigido: coordenada certa do 2207) | `index.html` → seção `#localizacao` |
 
 Os pontos que ainda faltam estão marcados no código com o comentário `⚠️`.
 Buscar por `⚠️` no `index.html` encontra todos.
 
-**Faltam:** confirmar o produto da progressiva (5b), o domínio (7), os IDs de
-pixel (8) e a foto da Dulce em resolução original (12).
+**Faltam:** confirmar o produto da progressiva (5b), IDs de GA4/Google Ads
+(8b) e a foto da Dulce em resolução original (12).
 
 ### Sobre o planejamento de marketing da Nexxus
 
